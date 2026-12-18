@@ -2,6 +2,7 @@
 
 @php
     $warna = [
+        'putih' => 'bg-white text-hijau hover:bg-mint',
         'utama' => 'bg-hijau text-white hover:bg-hijau-tua',
         'garis' => 'border border-garis bg-white text-hijau hover:bg-mint',
         'bahaya' => 'border border-merah/40 bg-white text-merah hover:bg-red-50',

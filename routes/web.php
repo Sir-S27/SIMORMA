@@ -5,8 +5,11 @@ use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\PlaceholderController;
 use App\Http\Middleware\CekRole;
 use Illuminate\Support\Facades\Route;
+Use App\Http\Controllers\OnboardingController;
 
-Route::get('/', fn () => redirect()->route('login'));
+Route::get('/', fn () => redirect()->route('splash'));
+Route::get('/mulai', [OnboardingController::class, 'splash'])->name('splash');
+Route::get('/onboarding/{nomor}', [OnboardingController::class, 'langkah'])->whereNumber('nomor')->name('onboarding');
 
 Route::get('/login', [AuthController::class, 'form'])->name('login');
 Route::post('/login', [AuthController::class, 'proses'])->middleware('throttle:10,1')->name('proseslogin');
