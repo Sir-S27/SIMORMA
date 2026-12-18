@@ -20,6 +20,11 @@
     --color-kuning: #f5b301;
     --color-merah: #ef4444;
     --color-sukses: #22c55e;
+    --color-biru: #3b82f6;
+    --color-oranye: #f97316;
+    --color-ungu: #8b5cf6;
+
+    --radius-bingkai: 32px;
 
     --radius-kartu: 20px;
     --shadow-kartu: 0 2px 8px rgb(18 49 43 / 0.06);

@@ -42,20 +42,6 @@
                     <x-ui.icon nama="lock" class="mt-0.5 size-4 shrink-0" />
                     <p>Tidak ada pendaftaran mandiri. Hubungi admin jika ada kendala masuk.</p>
                 </div>
-
-                {{-- Akun contoh hanya tampil di lingkungan lokal. --}}
-                @if (app()->isLocal())
-                    <div class="mt-6">
-                        <p class="mb-2 text-sm font-medium text-redup">Masuk sebagai (demo)</p>
-                        <div class="flex flex-wrap gap-2">
-                            @foreach ($akun as $email => $a)
-                                <button type="button" data-demo data-email="{{ $email }}" data-sandi="{{ $kataSandi }}"
-                                    class="rounded-full border border-garis bg-white px-3.5 py-1.5 text-sm font-semibold text-hijau transition-colors hover:bg-mint">{{ ucfirst($a['role']) }}</button>
-                            @endforeach
-                        </div>
-                    </div>
-                @endif
-            </div>
         </section>
     </div>
 @endsection
